@@ -1,0 +1,4 @@
+{
+ "symboles": [],
+ "note": "Vide = les 30 marchés de base. Sinon, ta liste de symboles Yahoo, ex. [\"GC=F\", \"NQ=F\", \"BTC-USD\", \"TSLA\"]"
+}
