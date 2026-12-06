@@ -4,7 +4,7 @@ Le moteur de l'outil. **Tu n'as rien à faire ici** : Claude lance ces scripts t
 
 | Fichier | À quoi il sert |
 |---|---|
-| `radar.py` | scanne les 30 marchés en même temps et les classe du plus clair au moins clair |
+| `radar.py` | scanne les 36 marchés en même temps et les classe du plus clair au moins clair |
 | `humeur.py` | le calcul pour un marché : état (MONTE, DESCEND, STAGNE, CASSURE) et certitude |
 
 Curieux ? Tu peux les lancer à la main, depuis le dossier de l'outil :

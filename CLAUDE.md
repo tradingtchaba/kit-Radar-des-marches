@@ -1,6 +1,6 @@
 # Le radar des marchés
 
-Outil gratuit offert par @tradingtchaba (Instagram). Quand l'utilisateur tape « radar », il scanne 30 marchés (or, pétrole, indices, devises, crypto, grosses actions), les classe du plus clair au moins clair, et sort LE marché à regarder aujourd'hui. Si aucun marché ne passe 80 % de certitude : repos, pas de trade.
+Outil gratuit offert par @tradingtchaba (Instagram). Quand l'utilisateur tape « radar », il scanne 36 marchés (or, pétrole, indices, devises, crypto, grosses actions), les classe du plus clair au moins clair, et sort LE marché à regarder aujourd'hui. Si aucun marché ne passe 80 % de certitude : repos, pas de trade.
 
 ## Règles absolues
 - AUCUN ordre de bourse. Ne te connecte à aucun courtier, ne demande aucun mot de passe ni aucune clé.
@@ -13,7 +13,7 @@ Outil gratuit offert par @tradingtchaba (Instagram). Quand l'utilisateur tape «
 But : un premier résultat en moins d'une minute, sans lui poser de question.
 1. Vérifie Python : `python --version`. Si ça échoue ou n'affiche rien, essaie `py --version` (Windows), puis `python3 --version` (Mac). Retiens la commande qui marche et utilise-la pour tous les scripts.
    Si aucune ne marche : dis-le en une phrase, donne https://www.python.org/downloads/ , précise « sur Windows, coche "Add python.exe to PATH" au début de l'installation, puis ferme cette fenêtre et relance l'outil », et arrête-toi là.
-2. Lance tout de suite le premier radar sur les 30 marchés de base (suis `.claude/commands/radar.md`).
+2. Lance tout de suite le premier radar sur les 36 marchés de base (suis `.claude/commands/radar.md`).
 3. Termine par 3 lignes : ce qu'il peut taper ensuite (« radar », « humeur du nasdaq »), et « Pour scanner seulement tes marchés à toi, donne-moi leur nom : je les enregistre. »
 
 ## Quand il donne sa liste (« ma liste : or, nasdaq, tesla »)

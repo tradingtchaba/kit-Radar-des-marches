@@ -1,8 +1,8 @@
-"""Radar : scanne 30 marchés et sort le plus clair du jour.
+"""Radar : scanne 36 marchés et sort le plus clair du jour.
 
 Python 3 seul, rien à installer. Même calcul que l'outil « humeur du marché » (outils/humeur.py),
 appliqué à chaque marché, puis classement du plus clair au moins clair.
-Usage : python outils/radar.py            (les 30 marchés de base)
+Usage : python outils/radar.py            (les 36 marchés de base)
         python outils/radar.py GC=F TSLA  (ta propre liste de symboles Yahoo)
 Affiche un JSON. Aucun ordre passé, pas un conseil.
 """
@@ -21,6 +21,8 @@ MARCHES = {
     "EURUSD=X": "EUR/USD", "GBPUSD=X": "GBP/USD", "JPY=X": "USD/JPY", "AUDUSD=X": "AUD/USD",
     "CHF=X": "USD/CHF", "CAD=X": "USD/CAD",
     "BTC-USD": "Bitcoin", "ETH-USD": "Ethereum", "SOL-USD": "Solana", "XRP-USD": "XRP",
+    "BNB-USD": "BNB", "DOGE-USD": "Dogecoin", "ADA-USD": "Cardano", "AVAX-USD": "Avalanche",
+    "LINK-USD": "Chainlink", "LTC-USD": "Litecoin",
     "AAPL": "Apple", "NVDA": "Nvidia", "TSLA": "Tesla", "MSFT": "Microsoft", "AMZN": "Amazon",
     "META": "Meta", "MC.PA": "LVMH", "TTE.PA": "TotalEnergies",
 }

@@ -1,12 +1,12 @@
 ---
-description: Le radar - scanne 30 marchés, les classe du plus clair au moins clair, et sort le marché à regarder aujourd'hui. Repos si rien ne passe 80 %.
+description: Le radar - scanne 36 marchés, les classe du plus clair au moins clair, et sort le marché à regarder aujourd'hui. Repos si rien ne passe 80 %.
 argument-hint: (vide) | ta liste de symboles Yahoo, ex. GC=F TSLA BTC-USD
 ---
 
 ## 1. La liste
 - Si l'utilisateur donne des symboles (« $ARGUMENTS »), utilise-les.
 - Sinon, si `config.json` contient une liste `symboles` non vide, utilise-la.
-- Sinon : les 30 marchés de base (rien à passer au script).
+- Sinon : les 36 marchés de base (rien à passer au script).
 
 ## 2. Le scan
 Lance `python outils/radar.py [symboles...]` (sur Mac `python3`). Un seul appel, il scanne tout.

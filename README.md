@@ -1,6 +1,6 @@
 # Le radar des marchés
 
-**Arrête de trader le mauvais marché.** Tu tapes « radar » : Claude scanne 30 marchés en quelques secondes, les classe du plus clair au moins clair, et te sort **le marché à regarder aujourd'hui**. Si rien n'est clair : repos.
+**Arrête de trader le mauvais marché.** Tu tapes « radar » : Claude scanne 36 marchés en quelques secondes, les classe du plus clair au moins clair, et te sort **le marché à regarder aujourd'hui**. Si rien n'est clair : repos.
 Outil gratuit de [@tradingtchaba](https://www.instagram.com/tradingtchaba/).
 
 ## 1. Avant de commencer (une seule fois)
@@ -26,13 +26,13 @@ Outil gratuit de [@tradingtchaba](https://www.instagram.com/tradingtchaba/).
    - **Mac** : ouvre Terminal, tape `cd ` (avec l'espace), glisse le dossier dans la fenêtre, Entrée. Puis tape `claude "démarre"` et Entrée.
 3. **La première fois**, Claude demande si tu fais confiance à ce dossier : réponds oui.
 
-C'est tout. Claude vérifie ton installation et lance tout de suite ton premier radar sur les 30 marchés.
+C'est tout. Claude vérifie ton installation et lance tout de suite ton premier radar sur les 36 marchés.
 
 ## 3. Ce que tu peux taper
 
 | Tu tapes | Tu obtiens |
 |---|---|
-| `radar` | le classement des 30 marchés et le plus clair du jour |
+| `radar` | le classement des 36 marchés et le plus clair du jour |
 | `humeur du nasdaq`, `humeur de l'or`... | le détail d'un marché |
 | `radar GC=F TSLA BTC-USD` | le radar sur ta propre liste (symboles Yahoo Finance) |
 | `ma liste : or, nasdaq, tesla` | Claude enregistre ta liste pour les prochains radars |
@@ -40,7 +40,7 @@ C'est tout. Claude vérifie ton installation et lance tout de suite ton premier 
 ## Ce que tu reçois
 
 ```
-Radar · 30 marchés · 1 h
+Radar · 36 marchés · 1 h
 1. Nasdaq (NQ=F)    DESCEND  94 %
 2. Or (GC=F)        MONTE    81 %
 3. CAC 40 (^FCHI)   MONTE    61 %
@@ -51,12 +51,12 @@ Stratégie qui colle : vendre les rebonds
 
 Si aucun marché ne passe 80 % : « Aucun marché clair aujourd'hui. Repos. »
 
-## Les 30 marchés scannés
+## Les 36 marchés scannés
 
 - **Matières premières** : or, argent, pétrole, gaz naturel, cuivre
 - **Indices** : Nasdaq, S&P 500, Dow Jones, DAX, CAC 40, FTSE 100, Nikkei
 - **Devises** : EUR/USD, GBP/USD, USD/JPY, AUD/USD, USD/CHF, USD/CAD
-- **Crypto** : bitcoin, ethereum, solana, XRP
+- **Crypto** : bitcoin, ethereum, solana, XRP, BNB, dogecoin, cardano, avalanche, chainlink, litecoin
 - **Actions** : Apple, Nvidia, Tesla, Microsoft, Amazon, Meta, LVMH, TotalEnergies
 
 ## Comment il calcule
