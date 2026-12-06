@@ -9,9 +9,9 @@
       "Bash(py outils/humeur.py:*)",
       "Bash(python --version)",
       "Bash(python3 --version)",
-      "Write(historique.csv)",
       "Edit(historique.csv)",
-      "Write(config.json)"
+      "Edit(config.json)",
+      "Bash(py --version)"
     ]
   }
 }
